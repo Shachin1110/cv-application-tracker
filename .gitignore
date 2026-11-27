@@ -1,0 +1,10 @@
+# Local application data may contain private notes and contacts.
+applications.db
+applications.db-journal
+applications.db-shm
+applications.db-wal
+applications.csv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
